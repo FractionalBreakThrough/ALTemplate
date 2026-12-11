@@ -160,19 +160,15 @@
 /* === Kids === */
 .thcf-kids-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;max-width:1140px;margin:0 auto}
 @media (max-width:900px){.thcf-kids-grid{grid-template-columns:1fr}}
-.thcf-kid-card{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.04),0 0 0 1px var(--gray-100);transition:transform .3s,box-shadow .3s}
+.thcf-kid-card{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.04),0 0 0 1px var(--gray-100);transition:transform .3s,box-shadow .3s;display:flex;flex-direction:column}
 .thcf-kid-card:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(0,0,0,.10),0 0 0 1px var(--gray-100)}
-.thcf-kid-card-body{padding:30px}
+.thcf-kid-card-body{padding:30px;flex:1}
 .thcf-kid-top{display:flex;align-items:center;gap:14px;margin-bottom:16px}
 .thcf-kid-icon{width:48px;height:48px;border-radius:12px;display:flex;align-items:center;justify-content:center;color:#fff}
 .thcf-kid-age{font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--gray-500)}
 .thcf-kid-card h3{font-size:24px;font-weight:700;margin-bottom:10px;color:var(--gray-800)}
 .thcf-kid-card p{color:var(--gray-600);line-height:1.65}
 .thcf-kid-card-bar{height:6px}
-.thcf-kid-note{margin:clamp(28px,4vw,40px) auto 0;max-width:780px;background:var(--gray-50);border-radius:16px;padding:24px;display:flex;gap:18px;align-items:flex-start;box-shadow:0 0 0 1px var(--gray-100)}
-.thcf-kid-note-icon{flex-shrink:0;width:46px;height:46px;border-radius:12px;background:var(--teal-dark);color:#fff;display:flex;align-items:center;justify-content:center}
-.thcf-kid-note strong{display:block;font-weight:700;color:var(--gray-800);margin-bottom:6px}
-.thcf-kid-note p{color:var(--gray-600);line-height:1.6}
 
 /* === Service flow timeline === */
 .thcf-timeline-wrap{max-width:780px;margin:0 auto;background:#fff;border-radius:16px;padding:40px 36px;box-shadow:0 1px 3px rgba(0,0,0,.04),0 0 0 1px var(--gray-100)}
@@ -483,15 +479,6 @@
         <p>Middle and high schoolers meet Sundays during service plus Wednesdays at 7 PM for worship, teaching, and small groups.</p>
       </div>
       <div class="thcf-kid-card-bar" style="background:var(--gold)"></div>
-    </div>
-  </div>
-  <div class="thcf-kid-note thcf-reveal">
-    <div class="thcf-kid-note-icon">
-      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
-    </div>
-    <div>
-      <strong>Have a child with special needs?</strong>
-      <p>Mention it on the visit form below or call us ahead — we'll have a buddy ready and a quiet space available if you'd like one.</p>
     </div>
   </div>
 </section>
